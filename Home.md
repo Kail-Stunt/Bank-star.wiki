@@ -28,7 +28,7 @@
 
 [Требования к системе и варианты использования](https://github.com/Kail-Stunt/Bank-star/wiki/%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5-%D0%B8-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F) — Пользовательские истории (User Stories), нефункциональные требования и диаграмма вариантов использования.
 
-[🗺️ Матрица отслеживания (Трейсинг)](https://github.com/Mishel45/star-bank-recommendation/wiki/Requirements-Traceability-Matrix) — Трейсинг требований к Issues, веткам и Pull Request на GitHub.
+[🗺️ Матрица отслеживания (Трейсинг)](https://github.com/Mishel45/star-bank-recommendation/wiki/Requirements-Traceability-Matrix) — Акторы системы (Actors), Функциональные требования (User Stories), Нефункциональные требования (Non-Functional Requirements).
 
 [🏛️ Архитектура и Диаграммы](https://github.com/Mishel45/star-bank-recommendation/wiki/Architecture) — Диаграмма компонентов, деятельность алгоритма выдачи (Activity) и описание гибридной логики.
 
