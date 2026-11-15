@@ -20,7 +20,7 @@
 
     "version": "0.0.1"
 
-  "servers":
+      "servers":
       ["url": "http://localhost:8080"
 
       "description": "Generated server url"]
@@ -38,7 +38,7 @@
 
       "description": "API для получения рекомендаций пользователей"]
 
-  "paths": 
+      "paths": 
 
     "/rule": 
 
