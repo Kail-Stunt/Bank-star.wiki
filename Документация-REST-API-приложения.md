@@ -1,43 +1,42 @@
-
-"openapi": "3.1.0",
+"openapi": "3.1.0"
 
   "info":
 
-    "title": "Bank Start API",
+    "title": "Bank Start API"
 
-    "description": "API для управления рекомендациями продуктов банка. Поддерживает динамические правила рекомендаций, статистику срабатываний и интеграцию с Telegram-ботом.",
+    "description": "API для управления рекомендациями продуктов банка. Поддерживает динамические правила рекомендаций статистику срабатываний и интеграцию с Telegram-ботом."
 
     "contact": 
 
-      "name": "Bank Start Team",
+      "name": "Bank Start Team"
 
-      "email": "support@bank-start.example.com",
+      "email": "support@bank-start.example.com"
 
     "license": 
 
-      "name": "Apache 2.0",
+      "name": "Apache 2.0"
 
-      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
 
-    "version": "0.0.1",
+    "version": "0.0.1"
 
   "servers":
-      ["url": "http://localhost:8080",
+      ["url": "http://localhost:8080"
 
-      "description": "Generated server url"],
+      "description": "Generated server url"]
 
   "tags":
-      ["name": "Rule Management",
+      ["name": "Rule Management"
 
-      "description": "API для управления динамическими правилами рекомендаций",
+      "description": "API для управления динамическими правилами рекомендаций"
     
-      "name": "Management",
+      "name": "Management"
 
-      "description": "Административные эндпоинты для управления сервисом",
+      "description": "Административные эндпоинты для управления сервисом"
     
-      "name": "Recommendations",
+      "name": "Recommendations"
 
-      "description": "API для получения рекомендаций пользователей"],
+      "description": "API для получения рекомендаций пользователей"]
 
   "paths": 
 
@@ -47,19 +46,19 @@
 
         "tags":
 
-        ["Rule Management"],
+        ["Rule Management"]
 
-        "summary": "Получение всех правил",
+        "summary": "Получение всех правил"
 
-        "description": "Возвращает список всех динамических правил рекомендаций",
+        "description": "Возвращает список всех динамических правил рекомендаций"
 
-        "operationId": "getAllRules",
+        "operationId": "getAllRules"
 
         "responses": 
 
           "200": 
 
-            "description": "Список правил получен",
+            "description": "Список правил получен"
 
             "content": 
 
@@ -67,19 +66,19 @@
 
                 "schema": 
 
-                  "$ref": "#/components/schemas/RuleListResponse",
+                  "$ref": "#/components/schemas/RuleListResponse"
 
       "post": 
 
         "tags":
 
-          ["Rule Management"],
+          ["Rule Management"]
 
-        "summary": "Создание нового правила рекомендаций",
+        "summary": "Создание нового правила рекомендаций"
 
-        "description": "Создаёт новое динамическое правило с условиями и рекомендуемым продуктом",
+        "description": "Создаёт новое динамическое правило с условиями и рекомендуемым продуктом"
 
-        "operationId": "createRule",
+        "operationId": "createRule"
 
         "requestBody": 
 
@@ -89,15 +88,15 @@
 
               "schema": 
 
-                "$ref": "#/components/schemas/DynamicRuleRequest",
+                "$ref": "#/components/schemas/DynamicRuleRequest"
 
-          "required": true,
+          "required": true
 
         "responses": 
 
           "200": 
 
-            "description": "Правило успешно создано",
+            "description": "Правило успешно создано"
 
             "content": 
 
@@ -105,11 +104,11 @@
 
                 "schema": 
 
-                  "$ref": "#/components/schemas/DynamicRuleResponse",
+                  "$ref": "#/components/schemas/DynamicRuleResponse"
 
           "400": 
 
-            "description": "Некорректный формат запроса",
+            "description": "Некорректный формат запроса"
 
             "content": 
 
@@ -117,26 +116,26 @@
 
                 "schema": 
 
-                  "$ref": "#/components/schemas/DynamicRuleResponse",
+                  "$ref": "#/components/schemas/DynamicRuleResponse"
 
     "/management/clear-caches": 
 
       "post": 
 
         "tags":
-          ["Management"],
+          ["Management"]
 
-        "summary": "Очистка всех кешей",
+        "summary": "Очистка всех кешей"
 
-        "description": "Инвалидирует все кеші Caffeine (productTypeCache, transactionSumCache, transactionCountCache)",
+        "description": "Инвалидирует все кеші Caffeine (productTypeCache transactionSumCache transactionCountCache)"
 
-        "operationId": "clearCaches",
+        "operationId": "clearCaches"
 
         "responses": 
 
           "200": 
 
-            "description": "Кеши успешно очищены",
+            "description": "Кеши успешно очищены"
 
             "content": 
 
@@ -144,11 +143,11 @@
 
                 "schema": 
 
-                  "type": "object",
+                  "type": "object"
 
                   "additionalProperties": 
 
-                    "type": "string",
+                    "type": "string"
 
     "/rule/stats": 
 
@@ -156,21 +155,21 @@
 
         "tags":
 
-          ["rule-stats-controller",
+          ["rule-stats-controller"
 
-          "Rule Management"],
+          "Rule Management"]
 
-        "summary": "Статистика срабатываний правил",
+        "summary": "Статистика срабатываний правил"
 
-        "description": "Возвращает количество срабатываний для каждого динамического правила",
+        "description": "Возвращает количество срабатываний для каждого динамического правила"
 
-        "operationId": "getRuleStats",
+        "operationId": "getRuleStats"
 
         "responses": 
 
           "200": 
 
-            "description": "Статистика получена",
+            "description": "Статистика получена"
 
             "content": 
 
@@ -178,42 +177,42 @@
 
                 "schema": 
 
-                  "$ref": "#/components/schemas/RuleStatsResponse",
+                  "$ref": "#/components/schemas/RuleStatsResponse"
 
     "/recommendation/user_id": 
 
       "get": 
 
         "tags":
-          ["Recommendations"],
+          ["Recommendations"]
 
-        "summary": "Получение рекомендаций",
+        "summary": "Получение рекомендаций"
 
-        "description": "Возвращает список рекомендаций для пользователя на основе его транзакций и правил",
+        "description": "Возвращает список рекомендаций для пользователя на основе его транзакций и правил"
 
-        "operationId": "getRecommendations",
+        "operationId": "getRecommendations"
 
         "parameters":
 
-            ["name": "user_id",
+            ["name": "user_id"
 
-            "in": "path",
+            "in": "path"
 
-            "description": "UUID пользователя",
+            "description": "UUID пользователя"
 
-            "required": true,
+            "required": true
 
             "schema": 
 
-              "type": "string",
+              "type": "string"
 
-              "format": "uuid"],
+              "format": "uuid"]
 
         "responses": 
 
           "200": 
 
-            "description": "Рекомендации получены",
+            "description": "Рекомендации получены"
 
             "content": 
 
@@ -221,11 +220,11 @@
 
                 "schema": 
 
-                  "$ref": "#/components/schemas/RecommendationDTO",
+                  "$ref": "#/components/schemas/RecommendationDTO"
 
           "400": 
 
-            "description": "Некорректный формат user_id",
+            "description": "Некорректный формат user_id"
 
             "content": 
 
@@ -233,7 +232,7 @@
 
                 "schema": 
 
-                  "$ref": "#/components/schemas/RecommendationDTO",
+                  "$ref": "#/components/schemas/RecommendationDTO"
 
     "/management/info": 
 
@@ -241,19 +240,19 @@
 
         "tags":
 
-         ["Management"],
+         ["Management"]
 
-        "summary": "Информация о сервисе",
+        "summary": "Информация о сервисе"
 
-        "description": "Возвращает название и версию сервиса для мониторинга",
+        "description": "Возвращает название и версию сервиса для мониторинга"
 
-        "operationId": "getInfo",
+        "operationId": "getInfo"
 
         "responses": 
 
           "200": 
 
-            "description": "Информация о сервисе",
+            "description": "Информация о сервисе"
 
             "content": 
 
@@ -261,11 +260,11 @@
 
                 "schema": 
 
-                  "type": "object",
+                  "type": "object"
 
                   "additionalProperties": 
 
-                    "type": "string",
+                    "type": "string"
 
     "/rule/product_id": 
 
@@ -273,35 +272,35 @@
 
         "tags":
 
-          ["Rule Management"],
+          ["Rule Management"]
 
-        "summary": "Удаление правила",
+        "summary": "Удаление правила"
 
-        "description": "Удаляет динамическое правило по идентификатору продукта вместе со статистикой",
+        "description": "Удаляет динамическое правило по идентификатору продукта вместе со статистикой"
 
-        "operationId": "deleteRule",
+        "operationId": "deleteRule"
 
         "parameters":
 
-            ["name": "product_id",
+            ["name": "product_id"
 
-            "in": "path",
+            "in": "path"
 
-            "required": true,
+            "required": true
 
             "schema": 
 
-              "type": "string"],
+              "type": "string"]
 
         "responses": 
 
           "204": 
 
-            "description": "Правило успешно удалено",
+            "description": "Правило успешно удалено"
 
           "404": 
 
-            "description": "Правило не найдено",
+            "description": "Правило не найдено"
 
   "components": 
 
@@ -309,183 +308,183 @@
 
       "DynamicRuleRequest": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "product_name": 
 
-            "type": "string",
+            "type": "string"
 
           "product_id": 
 
-            "type": "string",
+            "type": "string"
 
           "product_text": 
 
-            "type": "string",
+            "type": "string"
 
           "rule": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "$ref": "#/components/schemas/RuleQueryRequest",
+              "$ref": "#/components/schemas/RuleQueryRequest"
 
       "RuleQueryRequest": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "query": 
 
-            "type": "string",
+            "type": "string"
 
           "arguments": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "type": "string",
+              "type": "string"
 
           "negate": 
 
-            "type": "boolean",
+            "type": "boolean"
 
       "DynamicRuleResponse": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "id": 
 
-            "type": "string",
+            "type": "string"
 
-            "format": "uuid",
+            "format": "uuid"
 
           "product_name": 
 
-            "type": "string",
+            "type": "string"
 
           "product_id": 
 
-            "type": "string",
+            "type": "string"
 
           "product_text": 
 
-            "type": "string",
+            "type": "string"
 
           "rule": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "$ref": "#/components/schemas/RuleQueryResponse",
+              "$ref": "#/components/schemas/RuleQueryResponse"
 
       "RuleQueryResponse": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "query": 
 
-            "type": "string",
+            "type": "string"
 
           "arguments": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "type": "string",
+              "type": "string"
 
           "negate": 
 
-            "type": "boolean",
+            "type": "boolean"
 
       "RuleListResponse": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "data": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "$ref": "#/components/schemas/DynamicRuleResponse",
+              "$ref": "#/components/schemas/DynamicRuleResponse"
 
       "RuleStatItem": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "rule_id": 
 
-            "type": "string",
+            "type": "string"
 
-            "format": "uuid",
+            "format": "uuid"
 
           "count": 
 
-            "type": "integer",
+            "type": "integer"
 
-            "format": "int64",
+            "format": "int64"
 
       "RuleStatsResponse": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "stats": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "$ref": "#/components/schemas/RuleStatItem",
+              "$ref": "#/components/schemas/RuleStatItem"
 
       "RecommendationDTO": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "userId": 
 
-            "type": "string",
+            "type": "string"
 
           "recommendations": 
 
-            "type": "array",
+            "type": "array"
 
             "items": 
 
-              "$ref": "#/components/schemas/RecommendationItem",
+              "$ref": "#/components/schemas/RecommendationItem"
 
       "RecommendationItem": 
 
-        "type": "object",
+        "type": "object"
 
         "properties": 
 
           "name": 
 
-            "type": "string",
+            "type": "string"
 
           "id": 
 
-            "type": "string",
+            "type": "string"
 
           "text": 
 
