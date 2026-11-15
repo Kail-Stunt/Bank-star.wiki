@@ -14,7 +14,7 @@
 
 сессии JDBC Sessions (spring-boot-starter-session-jdbc);
 
-база данных H2 (встроенная, in-memory);
+базы данных H2 (встроенные, in-memory);
 
 внешние интеграции: Telegram Bots API (StarBankBot)
 
