@@ -25,7 +25,7 @@
 
       "description": "Generated server url"]
 
-  "tags":
+    "tags":
       ["name": "Rule Management"
 
       "description": "API для управления динамическими правилами рекомендаций"
@@ -265,8 +265,8 @@
                   "additionalProperties": 
 
                     "type": "string"
-
-    "/rule/product_id": 
+ 
+      "/rule/product_id": 
 
       "delete": 
 
@@ -302,9 +302,9 @@
 
             "description": "Правило не найдено"
 
-  "components": 
+    "components": 
 
-    "schemas": 
+      "schemas": 
 
       "DynamicRuleRequest": 
 
