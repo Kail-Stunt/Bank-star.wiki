@@ -1,5 +1,5 @@
 Ниже представлено полное описание всех доступных эндпоинтов рекомендательного сервиса банка «Стар» в формате Swagger/OpenAPI.
-
+```javascript
      "openapi": "3.1.0"
      "info": 
        "title": "Bank Start API"
@@ -264,3 +264,4 @@
                      "type": "string"                
                  "text": 
                      "type": "string"
+```
